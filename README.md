@@ -74,11 +74,11 @@ Strong focus on:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3324](https://github.com/apache/jackrabbit-oak/pull/3324#issuecomment-7279183089) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
-2. ❌ Closed PR [#3324](https://github.com/apache/jackrabbit-oak/pull/3324) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
-3. 💪 Opened PR [#3325](https://github.com/apache/jackrabbit-oak/pull/3325) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
-4. 💪 Opened PR [#3324](https://github.com/apache/jackrabbit-oak/pull/3324) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
-5. 🎉 Merged PR [#3222](https://github.com/apache/jackrabbit-oak/pull/3222) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
+1. 🎉 Merged PR [#3325](https://github.com/apache/jackrabbit-oak/pull/3325) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
+2. 🗣 Commented on [#3324](https://github.com/apache/jackrabbit-oak/pull/3324#issuecomment-7279183089) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
+3. ❌ Closed PR [#3324](https://github.com/apache/jackrabbit-oak/pull/3324) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
+4. 💪 Opened PR [#3325](https://github.com/apache/jackrabbit-oak/pull/3325) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
+5. 💪 Opened PR [#3324](https://github.com/apache/jackrabbit-oak/pull/3324) in [apache/jackrabbit-oak](https://github.com/apache/jackrabbit-oak)
 <!--END_SECTION:activity-->
 
 ---
